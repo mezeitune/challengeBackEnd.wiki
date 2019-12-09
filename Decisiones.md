@@ -1,4 +1,4 @@
-Decisiones tomadas: Se tomo el euro como base para convertir cambios de moneda dado que el servicio fixer posee esta moneda como default y si se quiere consultar con base en dolares se debe pagar otro plan
+Se tomo el euro como base para convertir cambios de moneda dado que el servicio fixer posee esta moneda como default y si se quiere consultar con base en dolares se debe pagar otro plan
 
 Las distancias son guardadas en un repositorio con el uso de un bloque sincrónico para guardar nueva información. Esto se hace en memoria , es decir que si se apaga la aplicacion y se vuelve a prender ya no estará la información vieja.
 
