@@ -1,8 +1,8 @@
 Como consultarlo por API:
  
-[GET] localhost:8081/ip/:ipNumber 
-
-Obtiene toda la informacion asociada a una ip. 
+[GET] localhost:9290/ip/:ipNumber 
+Por linea de comando -> curl -X GET http://localhost:9290/ip/:ipNumber
+Obtiene toda la información asociada a una ip. 
 
 Ejemplo de respuesta: 
 ```
@@ -32,8 +32,8 @@ Ejemplo de respuesta:
 ```
 
 [GET]/distances 
-
-Obtiene informacion asociada a distancias consultadas con anterioridad.
+Por linea de comando -> curl -X GET http://localhost:9290/distances
+Obtiene información asociada a distancias consultadas con anterioridad.
 
 Ejemplo de respuesta: 
 ```
