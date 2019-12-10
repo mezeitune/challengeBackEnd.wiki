@@ -1,7 +1,9 @@
 Como consultarlo por API:
  
 [GET] localhost:9290/ip/:ipNumber 
+
 Por linea de comando -> curl -X GET http://localhost:9290/ip/:ipNumber
+
 Obtiene toda la información asociada a una ip. 
 
 Ejemplo de respuesta: 
@@ -32,7 +34,9 @@ Ejemplo de respuesta:
 ```
 
 [GET]/distances 
+
 Por linea de comando -> curl -X GET http://localhost:9290/distances
+
 Obtiene información asociada a distancias consultadas con anterioridad.
 
 Ejemplo de respuesta: 
